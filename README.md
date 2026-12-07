@@ -34,7 +34,7 @@
 1. 手机 Obsidian → 设置 → 第三方插件 → 浏览 → 搜 **BRAT**（Beta Reviewers Auto-update Tester）→ 安装并启用
 2. BRAT → `Add Beta Plugin` → 填入仓库路径：
    ```
-   FreeWizardWu/obsidian-tencent-cos-uploader
+   DaWuWizard/obsidian-tencent-cos-uploader
    ```
 3. BRAT 会从最新 Release 下载 `manifest.json` / `main.js` / `versions.json` 并安装
 4. 到 设置 → 第三方插件 里启用 **Tencent COS Uploader**
